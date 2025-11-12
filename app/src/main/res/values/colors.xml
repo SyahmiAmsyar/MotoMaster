@@ -1,0 +1,14 @@
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- Your custom colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gold">#FFD700</color>
+    <color name="dark_gray">#444444</color>
+    <color name="default_button_color">#444444</color>
+    <color name="btn_correct_color">#388E3C</color>
+    <color name="btn_wrong_color">#D32F2F</color>
+</resources>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/intro_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Intro screen -->
+        <ImageView
+            android:id="@+id/introImage"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_marginTop="40dp"
+            android:src="@drawable/sbk1"
+            android:contentDescription="Intro Logo" />
+
+        <TextView
+            android:id="@+id/introText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MotoMaster Quiz"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:alpha="0"/>
+
+        <TextView
+            android:id="@+id/introSubText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Test your motorcycle parts knowledge!"
+            android:textSize="16sp"
+            android:textColor="#FFF8E1"
+            android:layout_marginTop="10dp"
+            android:alpha="0"/>
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Quiz"
+            android:layout_marginTop="25dp"
+            android:paddingHorizontal="30dp"
+            android:paddingVertical="10dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#fff"
+            android:alpha="0"/>
+
+        <!-- Timer Section -->
+        <LinearLayout
+            android:id="@+id/timerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/timerText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="01:00"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#D32F2F"
+                android:layout_marginBottom="8dp" />
+
+            <ProgressBar
+                android:id="@+id/timerProgressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="250dp"
+                android:layout_height="10dp"
+                android:max="60"
+                android:progress="60"
+                android:progressTint="#D32F2F"
+                android:indeterminate="false" />
+        </LinearLayout>
+
+        <!-- Score & Progress -->
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Score: 0"
+            android:textSize="18sp"
+            android:textColor="#000"
+            android:layout_marginTop="10dp"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:max="10"
+            android:progress="0"
+            android:progressTint="#4CAF50"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/progressText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Question 1 of 10"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:layout_marginTop="5dp"
+            android:visibility="gone" />
+
+        <!-- Question card -->
+        <LinearLayout
+            android:id="@+id/questionCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#EEEEEE"
+            android:padding="16dp"
+            android:layout_marginTop="20dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/questionImage"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_gravity="center_horizontal"
+                android:scaleType="fitCenter"
+                android:contentDescription="Question Image"/>
+
+            <TextView
+                android:id="@+id/questionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Question text"
+                android:textSize="18sp"
+                android:textColor="#000"
+                android:layout_marginTop="10dp" />
+
+            <ImageView
+                android:id="@+id/answerMark"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"
+                android:contentDescription="Answer Mark"/>
+        </LinearLayout>
+
+        <!-- Answer buttons -->
+        <LinearLayout
+            android:id="@+id/answersLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="15dp">
+
+            <Button
+                android:id="@+id/btnA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A"
+                android:backgroundTint="#FF9800"
+                android:textColor="#fff"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="B"
+                android:backgroundTint="#03A9F4"
+                android:textColor="#fff"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="C"
+                android:backgroundTint="#8BC34A"
+                android:textColor="#fff"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnD"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="D"
+                android:backgroundTint="#9C27B0"
+                android:textColor="#fff" />
+        </LinearLayout>
+
+        <!-- Skip / Previous -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="10dp">
+
+            <Button
+                android:id="@+id/btnPrevious"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Previous"
+                android:backgroundTint="#757575"
+                android:textColor="#fff"
+                android:layout_marginEnd="10dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnSkip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skip"
+                android:backgroundTint="#FF0000"
+                android:textColor="#fff"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Status dots -->
+        <LinearLayout
+            android:id="@+id/statusLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:gravity="center" />
+
+        <!-- Restart button -->
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Restart Quiz"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#fff"
+            android:layout_marginTop="20dp"
+            android:visibility="gone" />
+
+        <!-- Confetti view -->
+        <nl.dionsegijn.konfetti.xml.KonfettiView
+            android:id="@+id/konfettiView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="10dp"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:contentDescription="Confetti Effect"/>
+    </LinearLayout>
+</ScrollView>
